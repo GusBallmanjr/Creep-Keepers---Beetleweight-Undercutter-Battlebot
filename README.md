@@ -72,8 +72,10 @@ Creep Keepers Beetleweight Undercutter Battlebot
 |         | --> Images
 |         |
 |         |--> Machining
-|         |      | --> Gcode (Drilling)
-|         |      | --> CNC Setup Sheets
+|         |       | --> 3D Printing
+|         |       | --> Machining
+|         |              | --> Gcode (Drilling)
+|         |              | --> CNC Setup Sheets
 |
 ```
 [^1]: Worked on all iterations.

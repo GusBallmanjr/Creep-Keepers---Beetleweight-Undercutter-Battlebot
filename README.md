@@ -59,5 +59,5 @@ Creep Keepers Beetleweight Undercutter Battlebot
 ```
 [^1]: Worked on all iterations.
 [^2]: Worked on all iterations.
-[^3]: Worked on iteration 1.
-[^4]: Worked on iteration 1.
+[^3]: Worked on iteration 1 only.
+[^4]: Worked on iteration 1 only.

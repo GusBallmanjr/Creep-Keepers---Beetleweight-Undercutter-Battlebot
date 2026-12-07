@@ -71,7 +71,7 @@ Creep Keepers Beetleweight Undercutter Battlebot
 |         |
 |         | --> Images
 |         |
-|         |--> Machining
+|         |--> Manufacturing
 |         |       | --> 3D Printing
 |         |       | --> Machining
 |         |              | --> Gcode (Drilling)

@@ -14,6 +14,7 @@
 + [Prototype Files & Documentation](https://github.com/GusBallmanjr/Creep-Keepers---Beetleweight-Undercutter-Battlebot/blob/main/Prototype/Documentation/Prototype.md)
 + [Iteration 1 Files & Documentation](https://github.com/GusBallmanjr/Creep-Keepers---Beetleweight-Undercutter-Battlebot/blob/main/Iteration%201/Documentation/i1.md)
 + [Iteration 2 Files & Documentation](https://github.com/GusBallmanjr/Creep-Keepers---Beetleweight-Undercutter-Battlebot/blob/main/Iteration%202/Documentation/i2.md)
++ [Iteration 3 Files & Documentation](https://github.com/GusBallmanjr/Creep-Keepers---Beetleweight-Undercutter-Battlebot/blob/main/Iteration%203/Documentation/i3.md)
 
 ---
 
@@ -49,6 +50,24 @@ Creep Keepers Beetleweight Undercutter Battlebot
 |         |
 |         | --> Documentation
 |         |      | --> i2.md
+|         |
+|         | --> Images
+|         |
+|         |--> Machining
+|         |      | --> Gcode (Drilling)
+|         |      | --> CNC Setup Sheets
+|
+| --> / Iteration 3
+|         | --> CAD
+|         |      | --> Assemblies
+|         |      | --> Parts
+|         |              | --> Armor
+|         |              | --> Spinner Assembly
+|         |              | --> Chassis
+|         |              | --> Wheels
+|         |
+|         | --> Documentation
+|         |      | --> i3.md
 |         |
 |         | --> Images
 |         |

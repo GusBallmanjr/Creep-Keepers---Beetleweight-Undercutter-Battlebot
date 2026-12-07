@@ -11,8 +11,8 @@
 ---
 
 #### Overall Competition Record
-**Record:** 1-6
-**Exhibition Rounds:** 1-1
++ **Record:** 1-6
++ **Exhibition Rounds:** 1-1
 
 ---
 
